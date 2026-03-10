@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+f4`
+    <meta charset="UTF-8">
+    <title>Sleep Analysis</title>
+</head>
+<body>
+    <h2>Sleep Analysis</h2>
+
+    <p>Detected Sleep Cycles: <b>{{ cycles }}</b></p>
+    <p>Sleep Stage: <b>Light Sleep</b></p>
+
+    <a href="/alarm">
+        <button>Next</button>
+    </a>
+</body>
+</html>
